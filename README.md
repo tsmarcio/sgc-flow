@@ -6,11 +6,24 @@ O SGC Flow é uma reconstrução acadêmica de um sistema de gerenciamento de co
 
 ## Demonstração interativa
 
-[**Abrir demonstração online**](https://tsmarcio.github.io/laboratorio-csharp-sqlserver/) · [Arquivo HTML](docs/index.html) · [Código C#](src/Aulas.Console) · [Exercícios SQL](sql)
+[**Abrir demonstração online**](https://tsmarcio.github.io/sgc-flow/) · [Arquivo HTML](docs/index.html) · [Código C#](src/Aulas.Console) · [Exercícios SQL](sql)
 
 Para executar a demonstração localmente, clone o repositório e abra `docs/index.html` em um navegador. Também é possível publicar essa pasta no GitHub Pages.
 
 A interface é um **protótipo web demonstrativo** em HTML, CSS e JavaScript; utiliza dados inteiramente fictícios, data de referência 27/12/2026 e armazenamento local do navegador. Não está integrada ao console C# ou ao SQL Server e não inclui autenticação nem um backend de produção.
+
+
+## Prévia das telas
+
+**Dashboard gerencial** — indicadores, gráficos e contratos recentes.
+
+[![Dashboard gerencial](docs/screenshots/dashboard.jpg)](https://tsmarcio.github.io/sgc-flow/)
+
+| Gestão de contratos | Gestão de clientes |
+|:---:|:---:|
+| ![Contratos](docs/screenshots/contratos.jpg) | ![Clientes](docs/screenshots/clientes.jpg) |
+| **Equipe e responsáveis** | **Relatórios e vencimentos** |
+| ![Equipe](docs/screenshots/equipe.jpg) | ![Relatórios](docs/screenshots/relatorios.jpg) |
 
 ### O problema que a solução propõe resolver
 
@@ -38,7 +51,7 @@ Reúne consultas T-SQL, CRUD em C# com persistência JSON e um protótipo de Sis
 ## Estrutura
 
 ```text
-Projeto_Aulas_CSharp_SQLServer/
+sgc-flow/
 ├── README.md
 ├── .gitignore
 ├── src/Aulas.Console/
@@ -56,6 +69,8 @@ Projeto_Aulas_CSharp_SQLServer/
 │   ├── 04_order_top.sql
 │   └── 05_validar_laboratorio.sql
 └── docs/
+    ├── index.html
+    ├── screenshots/
     ├── ARQUITETURA.md
     └── ROTEIRO_ESTUDOS.md
 ```
@@ -126,7 +141,7 @@ O módulo SQL é independente do console. A autenticação, permissões reais, e
 ## Acesso ao código
 
 ```bash
-git clone https://github.com/tsmarcio/laboratorio-csharp-sqlserver.git
+git clone https://github.com/tsmarcio/sgc-flow.git
 ```
 
 Projeto acadêmico e de portfólio. Dados fictícios, sem propósito de uso comercial em produção.
