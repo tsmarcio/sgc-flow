@@ -72,7 +72,8 @@ sgc-flow/
     ├── index.html
     ├── screenshots/
     ├── ARQUITETURA.md
-    └── ROTEIRO_ESTUDOS.md
+    ├── ROTEIRO_ESTUDOS.md
+    └── boas-praticas/   (9 documentos)
 ```
 
 ## Executando o C#
@@ -131,6 +132,10 @@ A busca de Peter Krebs retorna um endereço fictício do domínio `example.test`
 
 - [Roteiro de estudos e correções](docs/ROTEIRO_ESTUDOS.md)
 - [Arquitetura e requisitos do SGC](docs/ARQUITETURA.md)
+
+### Documentação de boas práticas
+
+Os 9 documentos do projeto, em ordem: [README](docs/boas-praticas/00-README.md) · [Requisitos](docs/boas-praticas/01-Requisitos.md) · [Arquitetura](docs/boas-praticas/02-Arquitetura.md) · [Instalação e Configuração](docs/boas-praticas/03-Instalacao-e-Configuracao.md) · [Manual do Usuário](docs/boas-praticas/04-Manual-do-Usuario.md) · [Testes e Qualidade](docs/boas-praticas/05-Testes-e-Qualidade.md) · [Segurança e Privacidade](docs/boas-praticas/06-Seguranca-e-Privacidade.md) · [Changelog](docs/boas-praticas/07-Changelog.md) · [Operação e Suporte](docs/boas-praticas/08-Operacao-e-Suporte.md)
 
 ## Verificação e limites
 
