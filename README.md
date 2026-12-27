@@ -1,4 +1,36 @@
-# Laboratório de C# e SQL Server
+# SGC Flow — Sistema de Gerenciamento de Clientes e Contratos
+
+**Uma visão centralizada da carteira de clientes, contratos e responsabilidades.**
+
+O SGC Flow é uma reconstrução acadêmica de um sistema de gerenciamento de contratos (SGC), concebido para apoiar empresas de serviços no acompanhamento administrativo da carteira, identificar vencimentos, organizar responsáveis e consultar informações gerenciais.
+
+## Demonstração interativa
+
+[**Abrir demonstração online**](https://tsmarcio.github.io/laboratorio-csharp-sqlserver/) · [Arquivo HTML](docs/index.html) · [Código C#](src/Aulas.Console) · [Exercícios SQL](sql)
+
+Para executar a demonstração localmente, clone o repositório e abra `docs/index.html` em um navegador. Também é possível publicar essa pasta no GitHub Pages.
+
+A interface é um **protótipo web demonstrativo** em HTML, CSS e JavaScript; utiliza dados inteiramente fictícios, data de referência 27/12/2026 e armazenamento local do navegador. Não está integrada ao console C# ou ao SQL Server e não inclui autenticação nem um backend de produção.
+
+### O problema que a solução propõe resolver
+
+- Informação sobre clientes e contratos dispersa em documentos ou planilhas.
+- Dificuldade de identificar vencimentos e responsáveis.
+- Ausência de uma visão gerencial consolidada da carteira.
+
+### O que a demonstração apresenta
+
+| Tela | Objetivo |
+|---|---|
+| Visão geral | Indicadores de contratos ativos, valor contratual, clientes e vencimentos, com gráficos |
+| Contratos | Busca, filtros por situação, detalhes, minutas, fechamento, cancelamento e notas |
+| Clientes | Cadastro, edição, exclusão protegida por vínculos e classificação de potenciais |
+| Equipe | Gestão de responsáveis e contagem de contratos por funcionário |
+| Relatórios | Carteira por gerente, vencimentos e exportação CSV |
+
+**Arquitetura do laboratório:** console C#/.NET com modelos, serviços e persistência JSON; scripts de consultas SQL Server independentes; demonstração web local. Integração via ASP.NET Core, banco relacional, autenticação e notificações são evoluções planejadas, não funcionalidades comerciais concluídas.
+
+## Sobre o projeto acadêmico
 
 Projeto acadêmico reconstruído a partir de anotações, exercícios e capturas das aulas fornecidas.
 Reúne consultas T-SQL, CRUD em C# com persistência JSON e um protótipo de Sistema de Gerenciamento de Contratos (SGC).
@@ -91,7 +123,11 @@ O projeto foi reconstruído pedagogicamente, e não é uma cópia integral do c�
 Os testes estão incluídos para execução local. A compilação .NET e execução T-SQL não foram realizadas no ambiente de montagem, que não dispõe do SDK .NET ou do SQL Server. 
 O módulo SQL é independente do console. A autenticação, permissões reais, envio de notificações, agendamento automático e processamento de pagamentos não fazem parte desta implementação.
 
-## GitHub
+## Acesso ao código
 
-Extraia esta pasta, abra-a no Visual Studio Code e crie um repositório próprio.
-O projeto está preparado para versionamento; nenhuma contribuição histórica nem publicação em repositórios existentes é criada por este pacote.
+```bash
+git clone https://github.com/tsmarcio/laboratorio-csharp-sqlserver.git
+```
+
+Projeto acadêmico e de portfólio. Dados fictícios, sem propósito de uso comercial em produção.
+
